@@ -1,0 +1,117 @@
+[
+ {
+  "id": "asiasalat",
+  "name": "Lauwarmer Asiasalat",
+  "p": 4,
+  "bild": "auto:11",
+  "z": [
+   [
+    200,
+    "g",
+    "Reis, ungekocht",
+    700,
+    14
+   ],
+   [
+    1,
+    "",
+    "Brokkoli",
+    136,
+    11
+   ],
+   [
+    1,
+    "",
+    "Paprika",
+    47,
+    1.5
+   ],
+   [
+    1,
+    "Bund",
+    "Lauchzwiebeln",
+    32,
+    1.8
+   ],
+   [
+    200,
+    "g",
+    "Rotkohl, roh",
+    62,
+    2.8
+   ],
+   [
+    2,
+    "EL",
+    "Erdnussbutter",
+    192,
+    8
+   ],
+   [
+    2,
+    "EL",
+    "Gochujang",
+    88,
+    2
+   ],
+   [
+    2,
+    "EL",
+    "Sojabohnenpaste",
+    65,
+    4.3
+   ],
+   [
+    2,
+    "EL",
+    "Sojasoße",
+    18,
+    2.4
+   ],
+   [
+    2,
+    "EL",
+    "Wasser, kochend",
+    0,
+    0
+   ],
+   [
+    2,
+    "TL",
+    "Mirin",
+    29,
+    0
+   ],
+   [
+    2,
+    "TL",
+    "Reisessig",
+    2,
+    0
+   ],
+   [
+    1,
+    "Block",
+    "Räuchertofu",
+    340,
+    34
+   ],
+   [
+    2,
+    "TL",
+    "Sesamöl, geröstet",
+    81,
+    0
+   ],
+   [
+    1,
+    "EL",
+    "Rapsöl",
+    108,
+    0
+   ]
+  ],
+  "t": 1798381818275,
+  "seit": 1798364000000
+ }
+]
