@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mein Rezeptbuch</title>
+<meta name="claude:search" content="Persönliche Rezept-App mit einem ersten Rezept, einem lauwarmen Asiasalat. Man stellt Menge und Portionen ein, sieht die Kalorien pro Portion, trägt gegessene Portionen für heute ein und schickt die Zutaten an die Einkaufsliste Bring. Rote Seite mit gezeichneter Schüssel.">
+<meta name="robots" content="noindex">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Recipe","name":"Lauwarmer Asiasalat","author":{"@type":"Person","name":"Julian"},"recipeYield":"3",
+"recipeIngredient":["200 g Reis","1 Brokkoli","1 Paprika","1 Bund Lauchzwiebeln","200 g Rotkohl","2 EL Erdnussbutter","2 EL Gochujang","2 EL Sojabohnenpaste","2 EL Sojasoße","2 TL Mirin","2 TL Reisessig","1 Block Räuchertofu","2 TL Sesamöl","1 EL Rapsöl"]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1012);--ink:light-dark(#2a1115,#f8ebe6);--soft:light-dark(#6d4d50,#cfb0ac);--line:light-dark(#ecd9d5,#48292c);--red:light-dark(#c62f1d,#a92616);--plum:light-dark(#5b2150,#e3a6d6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,b.n{font-family:Gabarito,system-ui,sans-serif;line-height:1.05;margin:0}h2{font-size:26px;margin-bottom:14px}
+main>section{padding:30px max(16px,calc(50vw - 340px))}
+button,.go{font:600 16px Figtree,system-ui,sans-serif;min-height:48px;border-radius:12px;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<style>
+#top{background:var(--red);color:#fff;padding-top:22px;padding-bottom:26px}
+#top h1{font-size:clamp(34px,9vw,50px);max-width:11ch}
+#top svg{display:block;width:min(86%,370px);margin:14px auto 4px}
+.kc{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.kc b{font-size:58px}.kc span{font-size:18px}
+#top p{margin:4px 0 0}
+</style>
+<section id="top"><h1>Lauwarmer Asiasalat</h1>
+<svg id="bowl" viewBox="0 0 360 330" role="img" aria-label="Schüssel mit Reis, Brokkoli, Paprika, Rotkohl und Tofu"></svg>
+<div class="kc"><b class="n" id="kp"></b><span>kcal pro Portion</span></div>
+<p id="sub"></p></section>
+<style>
+#set{border-bottom:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0}
+.row small{display:block;color:var(--soft);font-size:14px}
+.st{display:flex;align-items:center;flex:none}.st button{width:48px;background:var(--line);color:var(--ink);font-size:22px}.st output{width:58px;text-align:center;font-weight:600;font-size:18px}
+.go{display:flex;align-items:center;justify-content:center;width:100%;margin-top:14px;background:var(--red);color:#fff;text-decoration:none;min-height:54px}
+.go[aria-disabled]{background:var(--line);color:var(--soft);cursor:default}
+#bn{color:var(--soft);font-size:14px;margin:8px 0 0}
+</style>
+<section id="set">
+<div class="row"><div>Kochmenge<small>1× ist dein Originalrezept</small></div><div class="st"><button id="f-" aria-label="Kochmenge verringern">−</button><output id="fo"></output><button id="f+" aria-label="Kochmenge erhöhen">+</button></div></div>
+<div class="row"><div>Portionen je Originalrezept<small>So teilst du die Menge auf</small></div><div class="st"><button id="p-" aria-label="Weniger Portionen">−</button><output id="po"></output><button id="p+" aria-label="Mehr Portionen">+</button></div></div>
+<a class="go" id="bring">An Bring senden</a><p id="bn"></p></section>
+<style>
+#zl{list-style:none;margin:0;padding:0}#zl li{display:grid;grid-template-columns:84px 1fr auto;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+#zl b{font-weight:600}#zl span:last-child{color:var(--soft);font-variant-numeric:tabular-nums}
+#zut p{color:var(--soft);font-size:14px;margin:14px 0 0}
+</style>
+<section id="zut"><h2>Zutaten</h2><ul id="zl"></ul>
+<p>Kalorien sind Schätzwerte aus üblichen Durchschnittswerten. Angenommen: Brokkoli 400 g geputzt, Räuchertofu 200 g. Die Angaben auf deinen Packungen sind genauer.</p></section>
+<style>
+#heute{background:light-dark(#f7e3ef,#331a2e)}
+#heute .kc b{color:var(--plum);font-size:48px}
+#add{width:100%;background:light-dark(#5b2150,#e3a6d6);color:light-dark(#fff,#2a1115);margin:10px 0}
+#log{list-style:none;padding:0;margin:0}#log li{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#log button{background:none;color:var(--plum);padding:0 4px}
+</style>
+<section id="heute"><h2>Heute gegessen</h2>
+<div class="kc"><b class="n" id="sum"></b><span>kcal eingetragen</span></div>
+<div class="row"><div>Portionen</div><div class="st"><button id="e-" aria-label="Weniger gegessen">−</button><output id="eo"></output><button id="e+" aria-label="Mehr gegessen">+</button></div></div>
+<button id="add"></button><ul id="log"></ul></section>
+</main>
+<script>{
+const Z=[[200,'g','Reis, ungekocht',700,14],[1,'','Brokkoli',136,11],[1,'','Paprika',47,1.5],[1,'Bund','Lauchzwiebeln',32,1.8],[200,'g','Rotkohl, roh',62,2.8],[2,'EL','Erdnussbutter',192,8],[2,'EL','Gochujang',88,2],[2,'EL','Sojabohnenpaste',65,4.3],[2,'EL','Sojasoße',18,2.4],[2,'EL','Wasser, kochend',0,0],[2,'TL','Mirin',29,0],[2,'TL','Reisessig',2,0],[1,'Block','Räuchertofu',340,34],[2,'TL','Sesamöl, geröstet',81,0],[1,'EL','Rapsöl',108,0]];
+const $=i=>document.getElementById(i),K='rezeptbuch-v1',de=n=>n.toLocaleString('de-DE');
+const total=Z.reduce((a,z)=>a+z[3],0),prot=Z.reduce((a,z)=>a+z[4],0);
+let s={f:1,p:3,e:1,log:[]};try{s={...s,...JSON.parse(localStorage.getItem(K)||'{}')}}catch{}
+const day=()=>new Date().toLocaleDateString('sv-SE');
+const web=location.protocol==='https:'&&!/claude/.test(location.hostname);
+const live=web&&location.hostname.endsWith('.github.io');
+function draw(){
+ const kp=Math.round(total/s.p);
+ $('kp').textContent=de(kp);$('sub').textContent=`etwa ${Math.round(prot/s.p)} g Eiweiß · ganze Menge ${de(total*s.f)} kcal`;
+ $('fo').textContent=s.f+'×';$('po').textContent=s.p;$('eo').textContent=de(s.e);
+ $('zl').innerHTML=Z.map(z=>`<li><b>${de(z[0]*s.f)} ${z[1]}</b><span>${z[2]}</span><span>${de(z[3]*s.f)} kcal</span></li>`).join('');
+ const b=$('bring');
+ if(live){b.href='https://api.getbring.com/rest/bringrecipes/deeplink?url='+encodeURIComponent(location.origin+location.pathname)+`&source=web&baseQuantity=${s.p}&requestedQuantity=${s.p*s.f}`;b.removeAttribute('aria-disabled');$('bn').textContent='In Bring kannst du abwählen, was du schon zu Hause hast.'}
+ else{b.setAttribute('aria-disabled','true');$('bn').textContent='Wird aktiv, sobald die Seite auf GitHub Pages online ist.'}
+ const t=s.log.filter(x=>x.d===day());
+ $('sum').textContent=de(t.reduce((a,x)=>a+x.k,0));$('add').textContent=`${de(Math.round(total/s.p*s.e))} kcal eintragen`;
+ $('log').innerHTML=t.map(x=>`<li><span>${de(+x.n)} Portion${x.n===1?'':'en'}, ${de(+x.k)} kcal</span><button data-id="${+x.id}">Entfernen</button></li>`).join('');
+ try{localStorage.setItem(K,JSON.stringify(s))}catch{}
+}
+const step=(k,d,lo,hi)=>{$(k+'-').onclick=()=>{s[k]=Math.max(lo,s[k]-d);draw()};$(k+'+').onclick=()=>{s[k]=Math.min(hi,s[k]+d);draw()}};
+step('f',1,1,4);step('p',1,1,8);step('e',.5,.5,6);
+$('add').onclick=()=>{s.log.push({id:Date.now(),d:day(),n:s.e,k:Math.round(total/s.p*s.e)});draw()};
+$('log').onclick=e=>{const i=e.target.dataset.id;if(i){s.log=s.log.filter(x=>x.id!=i);draw()}};
+document.addEventListener('visibilitychange',()=>document.hidden||draw());
+// Schüssel
+let r=7;const R=()=>(r=(r*16807)%2147483647)/2147483647;
+const spot=(a0,a1,n,f)=>Array.from({length:n},()=>{const a=(a0+R()*(a1-a0))*Math.PI/180,d=24+Math.sqrt(R())*92;return f(180+Math.cos(a)*d,158+Math.sin(a)*d,R()*180)}).join('');
+$('bowl').innerHTML=`<defs><clipPath id="c"><circle cx="180" cy="158" r="126"/></clipPath></defs>
+<ellipse cx="192" cy="186" rx="150" ry="140" fill="#8f1d10"/><circle cx="180" cy="158" r="150" fill="#2b2a33"/><circle cx="180" cy="158" r="138" fill="#403e4b"/><g clip-path="url(#c)"><circle cx="180" cy="158" r="126" fill="#f6efdf"/>
+<path d="M180 158L340 158A160 160 0 0 1 229 310Z" fill="#6d2a63"/><path d="M180 158L229 310A160 160 0 0 1 50 252Z" fill="#c98a4b"/><path d="M180 158L50 252A160 160 0 0 1 50 64Z" fill="#2f6b34"/><path d="M180 158L50 64A160 160 0 0 1 229 6Z" fill="#e8862a"/>`
++spot(292,354,70,(x,y,a)=>`<ellipse cx="${x}" cy="${y}" rx="6" ry="2.4" fill="${R()>.5?'#fff':'#e6dac0'}" transform="rotate(${a} ${x} ${y})"/>`)
++spot(6,66,34,(x,y,a)=>`<path d="M${x-13} ${y}q13 -9 26 0" fill="none" stroke="${R()>.4?'#a34f97':'#e2bddb'}" stroke-width="3.5" stroke-linecap="round" transform="rotate(${a} ${x} ${y})"/>`)
++spot(82,136,11,(x,y,a)=>`<g transform="rotate(${a/3} ${x} ${y})"><rect x="${x-13}" y="${y-11}" width="28" height="27" rx="4" fill="#7d4a20"/><rect x="${x-13}" y="${y-13}" width="26" height="24" rx="4" fill="#e3b275"/></g>`)
++spot(152,208,15,(x,y)=>`<circle cx="${x+2}" cy="${y+3}" r="15" fill="#1f4b25"/><circle cx="${x-5}" cy="${y}" r="9" fill="#4f9a45"/><circle cx="${x+6}" cy="${y-3}" r="9" fill="#5cab4e"/><circle cx="${x+1}" cy="${y-8}" r="7" fill="#77c062"/>`)
++spot(222,280,17,(x,y,a)=>`<rect x="${x-20}" y="${y-5}" width="40" height="10" rx="5" fill="${R()>.5?'#f7b32f':'#f39a1f'}" stroke="#c96512" stroke-width="1.5" transform="rotate(${a/2+20} ${x} ${y})"/>`)
++`<path d="M92 128q50 46 96 12t78 34q-40 38 -84 14t-88 26" fill="none" stroke="#b3230f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 124q48 42 92 10t70 30" fill="none" stroke="#e8604a" stroke-width="3" stroke-linecap="round"/>`
++spot(0,360,16,(x,y)=>`<circle cx="${x}" cy="${y}" r="6" fill="#d9f0b4" stroke="#5a9a3a" stroke-width="3"/>`)+'</g>';
+draw();
+}</script></body></html>
