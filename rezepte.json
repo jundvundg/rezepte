@@ -121,27 +121,8 @@
  },
  {
   "id": "udon",
-  "name": "Udon",
-  "p": 2,
-  "bild": "auto:2",
-  "z": [
-   [
-    null,
-    "",
-    "Brokkoli",
-    148,
-    14.4
-   ],
-   [
-    null,
-    "",
-    "Udon",
-    21,
-    0.6
-   ]
-  ],
-  "t": 1798560459775,
-  "seit": 1798560459775
+  "weg": true,
+  "t": 1798572250399
  },
  {
   "id": "kichererbsen-kidney-mit-schnitzel",
