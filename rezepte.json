@@ -142,5 +142,92 @@
   ],
   "t": 1798560459775,
   "seit": 1798560459775
+ },
+ {
+  "id": "kichererbsen-kidney-mit-schnitzel",
+  "name": "Kichererbsen/ Kidney mit Schnitzel",
+  "p": 2,
+  "bild": "auto:9:schnitzel",
+  "z": [
+   [
+    4,
+    "",
+    "Nomeat veggie Schnitzel (246 Kalorien pro 100g) 2x 200g packungen",
+    840,
+    126
+   ],
+   [
+    1,
+    "",
+    "Avocado",
+    198,
+    2.1
+   ],
+   [
+    1,
+    "Dose",
+    "Kichererbsen",
+    340,
+    18.8
+   ],
+   [
+    1,
+    "Dose",
+    "kidneybohnen",
+    275,
+    17.5
+   ],
+   [
+    30,
+    "ml",
+    "Rapsöl",
+    248,
+    0
+   ],
+   [
+    30,
+    "ml",
+    "Olivenöl",
+    248,
+    0
+   ],
+   [
+    null,
+    "",
+    "Essig",
+    4,
+    0
+   ],
+   [
+    1,
+    "",
+    "Zwiebel",
+    27,
+    1
+   ],
+   [
+    1,
+    "",
+    "Knoblauchzehe",
+    4,
+    0.2
+   ],
+   [
+    1,
+    "",
+    "Zitrone",
+    24,
+    0.4
+   ],
+   [
+    null,
+    "",
+    "Petersilie",
+    3,
+    0.4
+   ]
+  ],
+  "t": 1798569505985,
+  "seit": 1798569505985
  }
 ]
