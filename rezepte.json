@@ -147,7 +147,7 @@
   "id": "kichererbsen-kidney-mit-schnitzel",
   "name": "Kichererbsen/ Kidney mit Schnitzel",
   "p": 2,
-  "bild": "auto:9:schnitzel",
+  "bild": "auto:10:bowl",
   "z": [
    [
     4,
@@ -227,7 +227,7 @@
     0.4
    ]
   ],
-  "t": 1798569505985,
+  "t": 1798572241062,
   "seit": 1798569505985
  }
 ]
